@@ -38,6 +38,7 @@ Machine Learning
 
 ### TensorFlow related
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [Keras](https://keras.io) - Deep Learning library for Python. Convnets, recurrent neural networks, and more. Runs on TensorFlow or Theano.
 - [keras-contrib](https://github.com/farizrahman4u/keras-contrib) - Keras community contributions.
 - [TensorFlow](tensorflow.org) - An open-source software library for Machine Intelligence.
