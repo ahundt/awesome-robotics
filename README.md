@@ -75,6 +75,7 @@ Robot Operating System (ROS)
 
 - [ROS](ros.org) - Main ROS website.
 - [ros2/design](https://github.com/ros2/design) - Design documentation for ROS 2.0 effort.
+- [Vesk MCP](https://www.vesk.app/#install) - Connects coding agents to robotics checks for ROS 2 code, with local and hosted execution options.
 
 
 Kinematics, Dynamics, Constrained Optimization
